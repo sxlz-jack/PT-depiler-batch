@@ -104,7 +104,6 @@ pnpm build:dist    # or pnpm build:dist-firefox
 
 PDF 表格包含：
 
-```text
 站点 | 标题 | 分类 | 大小 | 评论
 
 ### 📝 改动说明 Changelog
