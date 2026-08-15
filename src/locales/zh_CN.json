@@ -1206,6 +1206,7 @@
       "default": "开发工具"
     },
     "Overview": {
+      "BatchSearch": "批量搜索",
       "DownloadHistory": "下载历史",
       "KeepUploadTask": "辅种任务",
       "MediaServerEntity": "媒体库",
@@ -1275,5 +1276,22 @@
     "queueConcurrency": "请求队列长度",
     "showDeadSite": "在概览中展示已被标记为死亡 （isDead） 的站点",
     "showPassedSite": "在概览中展示已被标记为离线 （isOffline） 或不允许查询用户信息的站点"
+  },
+  "BatchSearch": {
+    "title": "批量搜索",
+    "inputPlaceholder": "每行输入一个电视剧名称",
+    "searchPlan": "搜索方案",
+    "concurrency": "电视剧并发",
+    "start": "开始批量搜索",
+    "exportPdf": "导出 PDF",
+    "exportAll": "全部导出 PDF",
+    "rawOrder": "原始顺序",
+    "table": {
+      "site": "站点",
+      "title": "标题",
+      "category": "分类",
+      "size": "大小",
+      "comments": "评论"
+    }
   }
 }

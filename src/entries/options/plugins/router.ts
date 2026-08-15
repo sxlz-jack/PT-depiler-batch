@@ -66,6 +66,12 @@ export const routes: RouteRecordRaw[] = [
         component: () => import("../views/Overview/SearchEntity/Index.vue"),
       },
       {
+        path: "/batch-search",
+        name: "BatchSearch",
+        meta: { icon: "mdi-text-search" },
+        component: () => import("../views/Overview/BatchSearch/Index.vue"),
+      },
+      {
         path: "/search-result-snapshot",
         name: "SearchResultSnapshot",
         meta: { icon: "mdi-camera-plus" },
